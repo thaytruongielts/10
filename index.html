@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện thi tiếng Anh vào 10</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        #passage-container {
+            border: 1px solid #ddd;
+            padding: 15px;
+            background-color: #fafafa;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            max-height: 500px;
+            overflow-y: auto;
+        }
+        #passage-container h2 {
+            text-align: center;
+            color: #0056b3;
+        }
+        .question-section {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e9ecef;
+            border-radius: 5px;
+        }
+        .question-text {
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+        .options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .option-button {
+            padding: 10px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+        }
+        .option-button:hover {
+            background-color: #e0e0e0;
+        }
+        .option-button.selected {
+            border: 2px solid #007bff;
+            background-color: #e6f2ff;
+        }
+        button {
+            display: block;
+            width: 150px;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #submit-button {
+            background-color: #28a745;
+        }
+        #submit-button:hover {
+            background-color: #218838;
+        }
+        #results {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #d1e7dd;
+            border: 1px solid #a3cfbb;
+            border-radius: 5px;
+            display: none;
+        }
+        #results h3 {
+            margin-top: 0;
+        }
+        .correct {
+            color: green;
+        }
+        .incorrect {
+            color: red;
+        }
+        .error-message {
+            color: red;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Luyện thi tiếng Anh vào 10</h1>
+    
+    <button id="new-exam-button">Bài Mới</button>
+    
+    <div id="passage-container">
+        </div>
+
+    <div id="questions-container">
+        </div>
+    
+    <button id="submit-button">Nộp bài</button>
+
+    <div id="results">
+        <h3>Kết quả:</h3>
+        <p>Bạn đã trả lời đúng <span id="correct-count">0</span> / 6 câu.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
